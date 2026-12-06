@@ -13,15 +13,15 @@ interface Certificate {
 const certificates: Certificate[] = [
   {
     id: 1,
-    title: "AI Agent Development",
-    issuer: "Ahtisham's Certification",
-    date: "2026",
+    title: "Strands Agents: Build Your First AI Agent",
+    issuer: "Analytics Vidhya",
+    date: "Dec 2025",
     link: "assets/certificates/ai_agent.png"
   },
   {
     id: 2,
     title: "Large Language Models (LLMs)",
-    issuer: "Ahtisham's Certification",
+    issuer: "Professional Certification",
     date: "2026",
     link: "assets/certificates/llm_certificate.pdf"
   },
@@ -34,8 +34,8 @@ const certificates: Certificate[] = [
   },
   {
     id: 4,
-    title: "Generative AI Foundations",
-    issuer: "Ahtisham's Certification",
+    title: "Google Cloud Generative AI Studio",
+    issuer: "Google Cloud / Simplilearn",
     date: "2026",
     link: "assets/certificates/gen_ai_certificate.png"
   },
@@ -168,6 +168,33 @@ const Certificates: React.FC = () => {
               </motion.div>
             );
           })}
+        </div>
+
+        {/* Additional Professional Training from Updated CV & Resume */}
+        <div className="mt-12 p-6 rounded-2xl bg-slate-50 border border-slate-100">
+          <h3 className="text-sm sm:text-base font-bold text-slate-800 mb-4 flex items-center gap-2">
+            <ShieldCheck className="w-4 h-4 text-primary" /> Additional Professional Training
+          </h3>
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              { title: "AI Agents Specialist", issuer: "Analytics Vidhya", year: "2026" },
+              { title: "Advanced Machine Learning", issuer: "UniAthena", year: "2025" },
+              { title: "Deep Learning & Neural Networks", issuer: "DeepLearning.AI / Coursera", year: "2024" },
+              { title: "Introduction to Data Science", issuer: "Cisco", year: "2024" },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 shadow-xs"
+              >
+                <span className="font-semibold text-slate-900">{item.title}</span>
+                <span className="text-slate-400">•</span>
+                <span className="text-slate-600">{item.issuer}</span>
+                <span className="font-mono text-[11px] text-primary bg-primary/10 px-2 py-0.5 rounded-full">
+                  {item.year}
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 

@@ -6,61 +6,82 @@ import { Briefcase, Calendar, ExternalLink, MapPin, Award, Eye, X, Download } fr
 const experiences: ExperienceItem[] = [
   {
     id: 1,
-    role: "AI / ML Engineer Intern",
-    company: "Metropolitan Solutions (Pvt.) Ltd / Metropolitan Warehouse (USA)",
+    role: "AI Automation Engineer",
+    company: "Evren AI",
+    period: "Oct 2026 - Present",
+    workMode: "Full-time",
+    description: [
+      "Develop AI automation workflows and agent-based applications using Python, LLMs, and API integrations to support business processes.",
+      "Design and iterate on prompt-driven workflows, tool integrations, and automation logic with attention to reliability, maintainability, and error handling.",
+      "Collaborate on testing, debugging, and improving AI-enabled workflows and application integrations."
+    ]
+  },
+  {
+    id: 2,
+    role: "Junior AI Engineer",
+    company: "Metropolitan Warehouse & Delivery Corp., USA (MSPL)",
     companyUrl: "https://www.gomwd.com",
     period: "Dec 2025 - Jun 2026",
     workMode: "Onsite",
     certificateUrl: "assets/certificates/metropolitan_internship_certificate.jpg",
     certificateLabel: "View Experience Certificate",
     description: [
-      "Built agentic AI systems for logistics automation using LangGraph and Python in the Islamabad office.",
-      "Reduced manual operational tasks by 35% through intelligent process automation and event-driven pipelines.",
-      "Improved system reliability and fault tolerance using advanced state persistence techniques.",
-      "Collaborated on production-grade AI architectures for real-world logistical challenges."
-    ]
-  },
-  {
-    id: 2,
-    role: "AI & Machine Learning Intern",
-    company: "ITSOLERA Pvt. Ltd",
-    period: "Jun 2025 - Aug 2025",
-    workMode: "Onsite",
-    certificateUrl: "assets/certificates/itsolera_internship_certificate.jpg",
-    certificateLabel: "View Internship Certificate",
-    description: [
-      "Successfully completed an intensive onsite internship in Artificial Intelligence and Machine Learning.",
-      "Contributed to AI-Enhanced Detection of Fake and Bot Profiles on Social Media platforms.",
-      "Developed ML models for Construction Progress Monitoring and automated assessment.",
-      "Engineered Multi-Modal Risk Scoring models for disaster-prone agricultural zones."
+      "Built state-driven LangGraph agents for routing and dispatch with short- and long-term memory, reducing manual dispatch effort by approximately 40%.",
+      "Implemented durable checkpoints and human-in-the-loop recovery to resume interrupted multi-step workflows.",
+      "Improved SQL-agent schema mapping and prompt design for more reliable query generation over logistics datasets.",
+      "Deployed Dockerized AI services to AWS ECS/Fargate with S3, CloudWatch, and GitHub Actions CI/CD."
     ]
   },
   {
     id: 3,
-    role: "Machine Learning Lab Assistant",
-    company: "University of Azad Jammu and Kashmir (UAJK)",
-    companyUrl: "https://uajk.edu.pk/",
-    period: "Nov 2024 - May 2025",
-    workMode: "Onsite",
+    role: "AI / ML Engineer Intern",
+    company: "ITSOLERA Pvt Ltd",
+    period: "Jun 2025 - Aug 2025",
+    workMode: "Remote / Onsite",
+    certificateUrl: "assets/certificates/itsolera_internship_certificate.jpg",
+    certificateLabel: "View Internship Certificate",
     description: [
-      "Assisted undergraduate students in understanding and implementing machine learning models and data preprocessing techniques.",
-      "Automated evaluation pipelines for student projects, reducing grading time and improving feedback consistency.",
-      "Maintained lab computing resources and provided technical support for various AI/ML research activities."
+      "Delivered five end-to-end ML projects with automated preprocessing, feature engineering, and evaluation workflows.",
+      "Built NLP and ensemble classifiers for social-media bot and fake-profile detection, improving detection precision by 32%.",
+      "Developed multimodal agricultural risk-scoring and computer-vision models for construction progress monitoring."
     ]
   },
   {
     id: 4,
-    role: "AI & Machine Learning Intern",
-    company: "DevelopersHub Corporation",
+    role: "Undergraduate Researcher",
+    company: "AI & Data Science Laboratory, UAJK",
+    companyUrl: "https://uajk.edu.pk/",
+    period: "Sep 2024 - Jun 2025",
+    workMode: "Onsite",
+    description: [
+      "Designed a RAG pipeline for career counseling, integrating document ingestion, ChromaDB semantic retrieval, conversational clarification, and source-grounded recommendations.",
+      "Explored query reformulation and factual guardrails to reduce unsupported guidance."
+    ]
+  },
+  {
+    id: 5,
+    role: "Machine Learning Lab Assistant",
+    company: "University of Azad Jammu & Kashmir (UAJK)",
+    companyUrl: "https://uajk.edu.pk/",
+    period: "Nov 2024 - May 2025",
+    workMode: "Onsite",
+    description: [
+      "Mentored 60+ students in CNNs, RNNs, NLP, and machine learning; standardized hands-on ML/DL lab exercises.",
+      "Automated model benchmarking, cross-validation, and grading scripts, reducing faculty evaluation time by approximately 50%."
+    ]
+  },
+  {
+    id: 6,
+    role: "AI / ML Engineer Intern",
+    company: "Developers Hub Corporation",
     companyUrl: "https://www.developershubcorp.com",
     period: "May 2024 - Jul 2024",
-    workMode: "Hybrid / Remote",
+    workMode: "Remote",
     certificateUrl: "assets/certificates/developershub_internship_certificate.jpg",
     certificateLabel: "View Internship Letter",
     description: [
-      "Selected for the competitive AI and Machine Learning internship program at DevelopersHub Corporation.",
-      "Worked with collaborative tools, deep learning workflows, and data processing architectures.",
-      "Contributed to practical AI projects and participated in structured professional mentorship."
+      "Built ML pipelines for preprocessing, feature engineering, cross-validation, and reproducible metric tracking.",
+      "Prototyped NLP and deep-learning models using PyTorch and scikit-learn."
     ]
   }
 ];

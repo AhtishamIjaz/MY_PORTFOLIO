@@ -68,12 +68,12 @@ export const generatePDF = () => {
   // --- HEADER ---
   doc.setFont("helvetica", "bold");
   doc.setFontSize(24);
-  doc.text("Ahtisham", 105, y, { align: "center" });
+  doc.text("Ahtisham Ijaz", 105, y, { align: "center" });
   y += 8;
 
   doc.setFont("helvetica", "normal");
   doc.setFontSize(10);
-  doc.text("Azad Jammu and Kashmir, Pakistan | (+92) 314 9799265", 105, y, { align: "center" });
+  doc.text("Islamabad / Muzaffarabad, Pakistan | (+92) 314 9799265", 105, y, { align: "center" });
   y += 5;
   doc.text("ahtishamijaz55@gmail.com | linkedin.com/in/ahtisham-ijaz-768213342/", 105, y, { align: "center" });
   y += 5;
@@ -81,51 +81,62 @@ export const generatePDF = () => {
   y += 10;
 
   // --- ABOUT ME ---
-  addHeading("About Me");
-  addBody("AI Engineer specializing in Agentic AI systems, Retrieval-Augmented Generation (RAG), and production-grade machine learning architectures. Experienced in building scalable, fault-tolerant AI solutions using LangGraph, LangChain, and modern MLOps practices. Skilled in deploying real-world AI systems on AWS using Docker, CI/CD pipelines, and monitoring tools. Passionate about developing intelligent, autonomous systems for real-world problem solving.");
+  addHeading("Professional Summary");
+  addBody("AI Automation Engineer specializing in Python-based automation, agentic AI, large language model (LLM) applications, and retrieval-augmented generation (RAG). Experience developing LangGraph multi-agent workflows, Model Context Protocol (MCP) integrations, REST APIs, and production-oriented AI services using FastAPI, Docker, and AWS.");
 
   // --- EDUCATION ---
   addHeading("Education");
-  addSubHeading("Bachelor of Science in Computer Science", "Nov 2021 - Nov 2025");
-  addBody("University of Azad Jammu and Kashmir (UAJK) | Muzaffarabad, Pakistan");
-  addBody("Focus: Artificial Intelligence, Machine Learning, & Software Engineering");
+  addSubHeading("Bachelor of Science in Computer Science", "Oct 2021 - Jun 2025");
+  addBody("University of Azad Jammu and Kashmir (UAJK) | CGPA: 3.23 / 4.00");
+  addBody("Thesis: RAG-Based LLM Career-Counseling Recommendation System with Conversational Interface");
   
   // --- EXPERIENCE ---
-  addHeading("Work Experience & Internships");
-  
-  addSubHeading("AI / ML Engineer Intern", "Dec 2025 - Jun 2026");
-  addBody("Metropolitan Solutions (Pvt.) Ltd / Metropolitan Warehouse (USA) | Onsite", 0, 10);
-  y += 2;
-  addBullet("Built agentic AI systems for logistics automation using LangGraph and Python.");
-  addBullet("Reduced manual operational tasks by 35% using state persistence and custom tool integration.");
-  addBullet("Designed fault-tolerant agent architectures to ensure reliability in asynchronous communication.");
+  addHeading("Professional Experience");
 
-  addSubHeading("AI & Machine Learning Intern", "Jun 2025 - Aug 2025");
-  addBody("ITSOLERA Pvt. Ltd | Onsite", 0, 10);
+  addSubHeading("AI Automation Engineer", "Oct 2026 - Present");
+  addBody("Evren AI", 0, 10);
   y += 2;
-  addBullet("Contributed to AI-enhanced detection of fake and bot profiles on social media.");
-  addBullet("Developed ML models for construction monitoring and agricultural multi-modal risk scoring.");
+  addBullet("Develop AI automation workflows and agent-based applications using Python, LLMs, and API integrations.");
+  addBullet("Design and iterate on prompt-driven workflows, tool integrations, and reliable automation logic.");
+  
+  addSubHeading("Junior AI Engineer", "Dec 2025 - Jun 2026");
+  addBody("Metropolitan Warehouse & Delivery Corp., USA | Onsite", 0, 10);
+  y += 2;
+  addBullet("Built state-driven LangGraph agents for routing and dispatch, reducing manual dispatch effort by ~40%.");
+  addBullet("Implemented durable checkpoints, human-in-the-loop recovery, and improved SQL-agent schema mapping.");
+  addBullet("Deployed Dockerized AI services to AWS ECS/Fargate with S3, CloudWatch, and GitHub Actions CI/CD.");
+
+  addSubHeading("AI / ML Engineer Intern", "Jun 2025 - Aug 2025");
+  addBody("ITSOLERA Pvt Ltd", 0, 10);
+  y += 2;
+  addBullet("Delivered five end-to-end ML projects; improved social-media bot detection precision by 32%.");
+  addBullet("Developed multimodal agricultural risk-scoring and CV models for construction progress monitoring.");
 
   addSubHeading("Machine Learning Lab Assistant", "Nov 2024 - May 2025");
   addBody("University of Azad Jammu and Kashmir (UAJK) | Muzaffarabad, Pakistan", 0, 10);
   y += 2;
-  addBullet("Assisted students in implementing machine learning models and data preprocessing pipelines.");
-  addBullet("Automated grading evaluation workflows to improve student assessment efficiency.");
+  addBullet("Mentored 60+ students in CNNs, NLP, and ML; standardized hands-on lab exercises.");
+  addBullet("Automated model benchmarking and grading, reducing faculty evaluation time by ~50%.");
+
+  addSubHeading("AI / ML Engineer Intern", "May 2024 - Jul 2024");
+  addBody("Developers Hub Corporation | Remote", 0, 10);
+  y += 2;
+  addBullet("Built ML pipelines for preprocessing, cross-validation, and prototyped PyTorch/scikit-learn models.");
 
   // --- PROJECTS ---
   addHeading("Projects");
 
-  addSubHeading("WeatherPro AI");
-  addBody("Industrial MLOps weather forecasting system. Features real-time ingestion, RandomForestRegressor, experiment tracking with MLflow, and data drift detection via Evidently AI. Deployed on AWS using Docker and ECR.");
+  addSubHeading("SecureOrder - MCP Server and Agent Ecosystem");
+  addBody("Developed an MCP server exposing order-management, catalog, and customer tools to AI agents with granular access boundaries and A2A coordination using Python, FastAPI, PostgreSQL, and Docker.");
+
+  addSubHeading("Vision-Language Model Fine-Tuning");
+  addBody("Fine-tuned Qwen2-VL 2B and Gemma 2B on a single NVIDIA T4 using 4-bit QLoRA (~60% lower GPU memory) and built an image-to-LaTeX extraction workflow.");
+
+  addSubHeading("WeatherPro AI - MLOps Pipeline");
+  addBody("Built weather-data ingestion and tracked forecasting experiments with MLflow, Evidently AI drift monitoring, retraining triggers, and containerized AWS inference.");
   
-  addSubHeading("RAG Career Counseling System (Final Year Project)");
-  addBody("Intelligent counseling bot using RAG and LLMs to provide personalized career recommendations based on user profiles, vector databases, and embeddings. Developed with Flask and Python.");
-
-  addSubHeading("Agentic Email Assistant");
-  addBody("Autonomous agent powered by LangGraph and Docker. Manages emails, drafts responses, and categorizes incoming mail using advanced LLM reasoning and custom toolsets.");
-
-  addSubHeading("Persistent Roleplay Interviewer");
-  addBody("AI interviewer deployed on AWS. Utilizes state persistence to maintain conversation history and context across user sessions for a realistic practice experience.");
+  addSubHeading("RAG Career Counseling System (Undergraduate Thesis)");
+  addBody("Semantic indexing, ChromaDB retrieval, query clarification, and grounded LLM generation for academic and career guidance.");
 
   // --- SKILLS ---
   addHeading("Technical Skills");

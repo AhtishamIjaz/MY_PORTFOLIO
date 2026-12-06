@@ -7,13 +7,13 @@ const Footer: React.FC = () => {
         
         <div className="flex flex-col items-center">
             <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center text-center max-w-sm">
-                <span className="font-bold text-slate-900 text-lg mb-1">Ahtisham</span>
-                <span className="text-slate-500 text-sm font-medium">AI Engineer | Agentic AI Specialist</span>
+                <span className="font-bold text-slate-900 text-lg mb-1">Ahtisham Ijaz</span>
+                <span className="text-slate-500 text-sm font-medium">AI Automation Engineer | Agentic AI & LLM Applications</span>
             </div>
         </div>
 
         <p className="text-slate-500 text-sm font-medium">
-          © {new Date().getFullYear()} Ahtisham. All rights reserved.
+          © {new Date().getFullYear()} Ahtisham Ijaz. All rights reserved.
         </p>
       </div>
     </footer>

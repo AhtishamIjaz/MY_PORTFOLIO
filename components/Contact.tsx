@@ -219,7 +219,7 @@ ${name}`;
         <div className="flex flex-col items-center gap-6 md:gap-8 border-t border-slate-200 pt-8 md:pt-12">
             <div className="flex items-center gap-3 px-5 py-2.5 rounded-full bg-white border border-slate-200 shadow-sm text-sm sm:text-base">
                 <MapPin className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
-                <span className="text-slate-700 font-medium">Azad Jammu and Kashmir, Pakistan</span>
+                <span className="text-slate-700 font-medium">Islamabad / Muzaffarabad, Pakistan</span>
             </div>
 
             <div className="text-center">

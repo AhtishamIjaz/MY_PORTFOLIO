@@ -40,7 +40,13 @@ export interface Skill {
   name: string;
   level: number; // 0-100
   icon: React.ReactNode;
-  category: 'Agentic AI & Systems' | 'AI & Machine Learning' | 'Data & Databases' | 'Web & Backend' | 'Cloud & DevOps' | 'Programming & Tools';
+  category:
+    | 'AI Agents & Automation'
+    | 'Machine Learning & DL'
+    | 'Cloud & MLOps'
+    | 'APIs, Serving & Apps'
+    | 'Databases & Vector Stores'
+    | 'Programming Languages';
 }
 
 export interface ChatMessage {

@@ -152,5 +152,113 @@ export const projectDetailsData: Record<string, ProjectDetails> = {
         solution: "Integrated a query re-writing layer that standardizes medical terminology in the search query before fetching vector documentation."
       }
     ]
+  },
+  "secureorder-pro": {
+    id: "secureorder-pro",
+    tagline: "Model Context Protocol (MCP) server and multi-agent ecosystem with granular access boundaries.",
+    overview: [
+      "SecureOrder is an enterprise-oriented MCP server and agent ecosystem designed to safely connect AI agents to order-management, product catalog, and customer service workflows.",
+      "It enforces strict permission boundaries per agent role and supports structured agent-to-agent (A2A) coordination and reliable tool execution backed by PostgreSQL."
+    ],
+    howItWorks: [
+      "Exposes typed order-management, catalog, and customer tools over a FastAPI-powered MCP server.",
+      "Validates agent identity and granular role-based tool permissions before every tool call.",
+      "Persists transactional state and audit trails in PostgreSQL inside containerized Docker services.",
+      "Enables multi-agent A2A handoffs between intake, verification, and fulfillment agents."
+    ],
+    techStack: [
+      { name: "MCP & Python", reason: "Provides standardized tool discovery and invocation across heterogeneous LLM agents." },
+      { name: "FastAPI", reason: "High-performance asynchronous API layer for low-latency tool execution." },
+      { name: "PostgreSQL", reason: "ACID-compliant persistence for orders, permissions, and agent execution logs." },
+      { name: "Docker", reason: "Isolated, reproducible deployment across development and production environments." }
+    ],
+    features: [
+      { title: "Granular Access Boundaries", description: "Least-privilege tool permissions prevent unauthorized reads or mutations by autonomous agents." },
+      { title: "A2A Coordination", description: "Structured multi-agent delegation across catalog lookup, customer support, and order processing." },
+      { title: "Auditable Tool Execution", description: "Full parameter and outcome logging for every MCP tool invocation." }
+    ],
+    challenges: [
+      {
+        problem: "Preventing autonomous agents from invoking destructive order mutations without explicit policy validation.",
+        solution: "Implemented schema-enforced MCP tool guards with role-scoped capability tokens and deterministic validation checks."
+      }
+    ]
+  },
+  "llm-fine-tuning-pipeline": {
+    id: "llm-fine-tuning-pipeline",
+    tagline: "4-bit QLoRA fine-tuning of Qwen2-VL 2B and Gemma 2B on a single NVIDIA T4 with ~60% lower VRAM usage.",
+    overview: [
+      "Fine-tuning multimodal vision-language models typically demands high-memory enterprise GPUs. This project builds an accessible, memory-efficient PEFT pipeline capable of running on a single NVIDIA T4.",
+      "It applies LoRA/QLoRA and 4-bit quantization to Qwen2-VL 2B and Gemma 2B, including a specialized image-to-LaTeX extraction workflow for scientific and mathematical notation."
+    ],
+    howItWorks: [
+      "Loads base Qwen2-VL 2B / Gemma 2B weights in 4-bit NF4 quantized format using Unsloth and PyTorch.",
+      "Attaches low-rank LoRA adapters to attention and projection layers for parameter-efficient training.",
+      "Trains on paired mathematical/scientific image-to-LaTeX datasets with gradient checkpointing.",
+      "Evaluates exact-match and structural rendering accuracy before exporting merged or adapter weights."
+    ],
+    techStack: [
+      { name: "PyTorch & Unsloth", reason: "Accelerates QLoRA training and optimizes CUDA memory kernels on constrained T4 GPUs." },
+      { name: "Qwen2-VL 2B & Gemma 2B", reason: "Compact, high-performing open-weight vision-language and text models suitable for edge and cloud serving." },
+      { name: "LoRA / QLoRA", reason: "Reduces GPU memory footprint by ~60% while preserving fine-tuning quality." }
+    ],
+    features: [
+      { title: "4-Bit Quantized PEFT", description: "Trains multimodal 2B models comfortably within a single 16GB NVIDIA T4 GPU." },
+      { title: "Image-to-LaTeX Workflow", description: "Converts handwritten and printed equations from images into clean LaTeX markup." },
+      { title: "Reproducible Evaluation", description: "Tracks loss curves, token accuracy, and inference latency across adapter checkpoints." }
+    ],
+    challenges: [
+      {
+        problem: "Out-of-memory errors during multimodal vision-token sequence batches on 16GB T4 hardware.",
+        solution: "Combined 4-bit NF4 quantization, gradient accumulation, and Unsloth kernel optimizations to cut VRAM usage by ~60%."
+      }
+    ]
+  },
+  "applied-cv-yolo-mlops": {
+    id: "applied-cv-yolo-mlops",
+    tagline: "Computer vision auditing, social bot detection (+32% precision), and YOLO MLOps workflows.",
+    overview: [
+      "A collection of production-oriented computer vision and applied NLP pipelines spanning YOLO object detection, CNN-based construction progress monitoring, and ensemble social-media bot detection.",
+      "Each pipeline emphasizes automated preprocessing, feature engineering, cross-validation, and reproducible metric tracking."
+    ],
+    howItWorks: [
+      "Ingests labeled visual or social-graph datasets with automated preprocessing and DVC tracking.",
+      "Trains YOLO / CNN visual models for site progress auditing and object detection.",
+      "Combines NLP text representations with behavioral ensemble classifiers to flag automated social bot accounts.",
+      "Logs precision, recall, F1, and mAP metrics for reproducible model promotion."
+    ],
+    techStack: [
+      { name: "YOLO & CNNs", reason: "Real-time object detection and visual feature extraction for construction monitoring." },
+      { name: "NLP & Ensembles", reason: "Combines linguistic signals and metadata features to boost bot-detection precision by 32%." },
+      { name: "DVC & Python", reason: "Ensures dataset snapshots and preprocessing steps stay reproducible across experiments." }
+    ],
+    features: [
+      { title: "Social Bot Detection (+32% Precision)", description: "Hybrid NLP and ensemble classification pipeline identifying coordinated fake profiles." },
+      { title: "Construction Progress Auditing", description: "CNN-based visual assessment tracking structural milestones from site imagery." },
+      { title: "YOLO Detection MLOps", description: "Versioned training, validation, and inference pipeline with automated evaluation metrics." }
+    ]
+  },
+  "kidney-disease-classification-pipeline": {
+    id: "kidney-disease-classification-pipeline",
+    tagline: "Reproducible medical imaging CNN workflow powered by DVC and MLflow experiment tracking.",
+    overview: [
+      "An end-to-end deep learning MLOps pipeline built to classify kidney disease from CT scan imagery with full data lineage and experiment reproducibility.",
+      "Designed following modular software engineering practices with DVC pipeline stages and MLflow artifact logging."
+    ],
+    howItWorks: [
+      "Data ingestion and validation stages tracked via DVC.",
+      "Transfers and fine-tunes a CNN architecture on medical scan datasets.",
+      "Logs hyperparameters, confusion matrices, and model checkpoints to MLflow.",
+      "Exposes a clean prediction endpoint for clinical decision-support evaluation."
+    ],
+    techStack: [
+      { name: "TensorFlow / CNN", reason: "Extracts spatial diagnostic features from renal imaging scans." },
+      { name: "DVC", reason: "Tracks large medical image datasets and multi-stage pipeline dependencies." },
+      { name: "MLflow", reason: "Provides centralized experiment tracking and model registry versioning." }
+    ],
+    features: [
+      { title: "Data Version Control", description: "Every dataset update and training run is deterministically reproducible via DVC." },
+      { title: "Experiment Registry", description: "Compares CNN architectures, learning rates, and validation metrics in MLflow." }
+    ]
   }
 };

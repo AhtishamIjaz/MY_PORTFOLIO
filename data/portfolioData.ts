@@ -1,159 +1,172 @@
 export const portfolioData = {
-  name: "Ahtisham",
-  title: "AI Engineer | Agentic AI & RAG Systems | MLOps & Cloud (AWS)",
+  name: "Ahtisham Ijaz",
+  title: "AI Automation Engineer | Agentic AI | LLM Applications",
   tagline: "Building AI systems that don’t just work in notebooks — but scale in the real world.",
-  summary: "AI Engineer specializing in Agentic AI systems, Retrieval-Augmented Generation (RAG), and production-grade machine learning architectures. Experienced in building scalable, fault-tolerant AI solutions using LangGraph, LangChain, and modern MLOps practices. Skilled in deploying real-world AI systems on AWS using Docker, CI/CD pipelines, and monitoring tools. Passionate about developing intelligent, autonomous systems for real-world problem solving.",
+  summary: "AI Automation Engineer specializing in Python-based automation, agentic AI, large language model (LLM) applications, and retrieval-augmented generation (RAG). Experience developing LangGraph multi-agent workflows, Model Context Protocol (MCP) integrations, REST APIs, and production-oriented AI services using FastAPI, Docker, and AWS.",
   
   skills: [
     {
-      category: "AI & Machine Learning",
+      category: "AI Agents & Automation",
       items: [
-        "Agentic AI Systems",
-        "Retrieval-Augmented Generation (RAG)",
-        "LLM Fine-Tuning",
-        "LangGraph (Advanced)",
-        "LangChain",
-        "CrewAI (Agentic Framework)",
-        "Prompt Engineering",
-        "Deep Learning (CNN, RNN, LSTM, ANN)"
+        "LangGraph & Multi-Agent Workflows",
+        "LangChain & RAG Systems",
+        "Model Context Protocol (MCP) & A2A",
+        "CrewAI & n8n",
+        "Tool Calling & Prompt Engineering"
       ]
     },
     {
-      category: "MLOps & DevOps",
+      category: "Machine Learning & Deep Learning",
       items: [
-        "Docker & Containerization",
-        "CI/CD (GitHub Actions)",
-        "MLflow & Experiment Tracking",
-        "DVC (Data Versioning)",
-        "AWS (EC2, ECR, IAM, VPC)"
+        "PyTorch & TensorFlow",
+        "Hugging Face Transformers",
+        "LoRA / QLoRA & Unsloth",
+        "Scikit-learn, CNNs, RNNs, LSTMs",
+        "YOLO & Computer Vision"
       ]
     },
     {
-      category: "Programming & Development",
+      category: "Cloud, APIs & MLOps",
       items: [
-        "Python (Expert)",
-        "C++, JavaScript, Node.js",
-        "FastAPI, Flask, Streamlit",
-        "HTML, CSS, Bootstrap"
+        "AWS (EC2, ECS/Fargate, ECR, S3, CloudWatch)",
+        "Docker & CI/CD (GitHub Actions)",
+        "FastAPI, Flask, vLLM, Ollama, Streamlit",
+        "MLflow, DVC, Evidently AI"
       ]
     },
     {
-      category: "Databases & Tools",
+      category: "Languages & Databases",
       items: [
-        "ChromaDB, Weaviate, Redis",
-        "n8n (Workflow Automation)",
-        "MySQL, MongoDB",
-        "Power BI"
+        "Python, SQL, JavaScript, TypeScript, C++, Bash",
+        "PostgreSQL, MySQL, Redis",
+        "Pinecone, ChromaDB, Weaviate, FAISS"
       ]
     }
   ],
 
   projects: [
     {
+      id: "secureorder-pro",
+      title: "SecureOrder - MCP Server and Agent Ecosystem",
+      subtitle: "Python, MCP, FastAPI, PostgreSQL, Docker",
+      description: "Developed an MCP server exposing order-management, catalog, and customer tools to AI agents with granular access boundaries; supported agent-to-agent coordination and tool execution.",
+      techStack: ["Python", "MCP", "FastAPI", "PostgreSQL", "Docker"],
+      image: "https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?q=80&w=2070&auto=format&fit=crop"
+    },
+    {
+      id: "llm-fine-tuning-pipeline",
+      title: "Vision-Language Model Fine-Tuning",
+      subtitle: "Qwen2-VL 2B, Gemma 2B, PyTorch, LoRA/QLoRA",
+      description: "Fine-tuned vision-language models on a single NVIDIA T4 using 4-bit quantization, reducing GPU memory usage by approximately 60%; developed image-to-LaTeX extraction for mathematical content.",
+      techStack: ["Qwen2-VL 2B", "Gemma 2B", "PyTorch", "LoRA/QLoRA", "Unsloth"],
+      image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=2070&auto=format&fit=crop"
+    },
+    {
       id: "weatherpro-ai",
-      title: "WeatherPro AI",
-      subtitle: "Industrial AI Weather Forecasting System",
-      description: "A full-stack MLOps system designed for real-world weather prediction using cloud deployment and monitoring.",
+      title: "WeatherPro AI - MLOps Pipeline",
+      subtitle: "MLflow, Evidently AI, FastAPI, Docker, AWS",
+      description: "Built weather-data ingestion and tracked forecasting experiments; integrated drift monitoring, retraining triggers, and containerized inference on AWS.",
       features: [
         "Real-time data ingestion using OpenWeatherMap API",
         "Machine Learning model: RandomForestRegressor",
         "Model tracking with MLflow",
-        "Data Drift detection using Evidently AI",
+        "Data Drift detection and retraining triggers using Evidently AI",
         "FastAPI-based dashboard for live predictions"
       ],
       deployment: [
         "Docker containerization",
-        "AWS EC2 deployment",
-        "Image storage in Amazon ECR",
-        "Custom VPC networking"
+        "AWS deployment & ECR image storage"
       ],
-      techStack: ["Python", "Pandas", "Scikit-learn", "FastAPI", "MLflow", "Evidently AI", "Docker", "AWS"],
+      techStack: ["Python", "Scikit-learn", "FastAPI", "MLflow", "Evidently AI", "Docker", "AWS"],
       image: "https://images.unsplash.com/photo-1592210454359-9043f067919b?q=80&w=2070&auto=format&fit=crop"
     },
     {
       id: "rag-career-counseling",
-      title: "RAG-based Career Counseling System",
-      subtitle: "FYP Project",
-      description: "Built an intelligent chatbot using RAG + LLM to provide personalized career recommendations based on user profiles and market trends.",
+      title: "RAG-Based Career Counseling System",
+      subtitle: "Undergraduate Thesis",
+      description: "Built semantic indexing, retrieval, query clarification, and grounded generation for personalized academic and career guidance.",
       features: [
-        "Intelligent chatbot using RAG + LLM",
-        "Personalized career recommendations",
-        "Vector database + embeddings"
+        "Semantic indexing & ChromaDB retrieval",
+        "Conversational query clarification",
+        "Grounded LLM recommendations"
       ],
-      techStack: ["Python", "Flask", "HTML", "CSS", "Vector DB", "LLM"],
+      techStack: ["Python", "LangChain", "ChromaDB", "Flask"],
       image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=80&w=2070&auto=format&fit=crop"
     },
     {
       id: "agentic-email-assistant",
       title: "Agentic Email Assistant",
       subtitle: "LangGraph + Docker",
-      description: "An autonomous agent that manages emails, drafts responses, and categorizes incoming mail using advanced LLM reasoning.",
+      description: "Developed a LangGraph workflow for email classification, drafting, evaluation, revision, and human approval, with handling for API interruptions.",
       techStack: ["LangGraph", "Docker", "Python", "LLM"],
       image: "https://images.unsplash.com/photo-1596524430615-b46475ddff6e?q=80&w=2070&auto=format&fit=crop"
     },
     {
-      id: "persistent-roleplay-interviewer",
-      title: "Persistent Roleplay Interviewer",
-      subtitle: "AWS Deployment",
-      description: "An AI-powered interviewer that maintains state across sessions, providing a realistic interview experience.",
-      techStack: ["AWS", "Python", "LLM", "React"],
-      image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=2071&auto=format&fit=crop"
-    },
-    {
       id: "ai-medical-chatbot",
-      title: "AI Medical Chatbot",
-      subtitle: "RAG Based",
-      description: "A medical assistant capable of answering health-related queries using a curated medical knowledge base.",
-      techStack: ["RAG", "Python", "LLM"],
+      title: "MedGPT (AI Medical Chatbot)",
+      subtitle: "Biomedical NLP / Grounded Generation",
+      description: "Created a biomedical-document retrieval assistant with terminology normalization, citations, and safety guardrails.",
+      techStack: ["Sentence-Transformers", "LangChain", "ChromaDB", "FastAPI"],
       image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop"
     }
   ],
 
   experience: [
     {
-      role: "AI / ML Engineer Intern",
-      company: "Metropolitan Solutions (Pvt.) Ltd / Metropolitan Warehouse (USA)",
+      role: "AI Automation Engineer",
+      company: "Evren AI",
+      duration: "Oct 2026 - Present",
+      highlights: [
+        "Develop AI automation workflows and agent-based applications using Python, LLMs, and API integrations",
+        "Design and iterate on prompt-driven workflows, tool integrations, and automation logic with attention to reliability and error handling",
+        "Collaborate on testing, debugging, and improving AI-enabled workflows and application integrations"
+      ]
+    },
+    {
+      role: "Junior AI Engineer",
+      company: "Metropolitan Warehouse & Delivery Corp., USA",
       duration: "Dec 2025 - Jun 2026",
       highlights: [
-        "Built agentic AI systems for logistics automation using LangGraph and Python",
-        "Reduced manual operational tasks by 35% through intelligent process automation",
-        "Improved system reliability and fault tolerance using state persistence techniques"
+        "Built state-driven LangGraph agents for routing and dispatch with short- and long-term memory, reducing manual dispatch effort by ~40%",
+        "Implemented durable checkpoints and human-in-the-loop recovery to resume interrupted multi-step workflows",
+        "Improved SQL-agent schema mapping and prompt design for logistics datasets",
+        "Deployed Dockerized AI services to AWS ECS/Fargate with S3, CloudWatch, and GitHub Actions CI/CD"
       ]
     },
     {
-      role: "AI & Machine Learning Intern",
-      company: "ITSOLERA Pvt. Ltd",
+      role: "AI/ML Engineer Intern",
+      company: "ITSOLERA Pvt Ltd",
       duration: "Jun 2025 - Aug 2025",
       highlights: [
-        "AI-Enhanced Detection of Fake and Bot Profiles on Social Media",
-        "Machine Learning for Construction Progress Monitoring",
-        "Multi-Modal Risk Scoring for Disaster-Prone Agricultural Zones"
+        "Delivered five end-to-end ML projects with automated preprocessing, feature engineering, and evaluation workflows",
+        "Built NLP and ensemble classifiers for social-media bot detection, improving precision by 32%",
+        "Developed multimodal agricultural risk-scoring and computer-vision models for construction progress monitoring"
       ]
     },
     {
-      role: "Machine Learning Lab Assistant",
-      company: "University of Azad Jammu and Kashmir (UAJK)",
-      duration: "Nov 2024 - May 2025",
+      role: "Undergraduate Researcher & ML Lab Assistant",
+      company: "University of Azad Jammu & Kashmir (UAJK)",
+      duration: "Sep 2024 - Jun 2025",
       highlights: [
-        "Assisted undergraduate students in understanding and implementing ML models",
-        "Automated evaluation pipelines for student projects"
+        "Designed a RAG pipeline for career counseling with ChromaDB semantic retrieval and factual guardrails",
+        "Mentored 60+ students in CNNs, NLP, and ML; automated model benchmarking and grading (~50% time reduction)"
       ]
     },
     {
-      role: "AI & Machine Learning Intern",
-      company: "DevelopersHub Corporation",
+      role: "AI/ML Engineer Intern",
+      company: "Developers Hub Corporation",
       duration: "May 2024 - Jul 2024",
       highlights: [
-        "Contributed to AI and Machine Learning models and data processing pipelines",
-        "Gained practical experience with deep learning and collaborative tools"
+        "Built ML pipelines for preprocessing, feature engineering, cross-validation, and reproducible metric tracking",
+        "Prototyped NLP and deep-learning models using PyTorch and scikit-learn"
       ]
     }
   ],
 
   achievements: [
-    "Built 5+ production-grade AI systems",
-    "Designed fault-tolerant agent architectures",
-    "Improved system efficiency & reliability using checkpointing"
+    "Reduced manual logistics dispatch effort by ~40% using stateful LangGraph agents",
+    "Reduced VLM fine-tuning GPU memory usage by ~60% using 4-bit QLoRA quantization",
+    "Improved social-media bot detection precision by 32% with NLP & ensemble models"
   ],
 
   socials: {

@@ -32,13 +32,13 @@ const About: React.FC = () => {
 
             {/* Intro text */}
             <p className="text-slate-600 text-base leading-relaxed mb-10">
-              I am an AI Engineer specializing in Agentic AI systems, Retrieval-Augmented Generation (RAG), and production-grade machine learning architectures. I focus on building scalable, fault-tolerant AI solutions that solve complex real-world problems.
+              I am an AI Automation Engineer specializing in Python-based automation, agentic AI, large language model (LLM) applications, and retrieval-augmented generation (RAG). Currently building AI automation workflows at Evren AI, I focus on reliable, production-oriented AI services that scale in real-world environments.
             </p>
 
             {/* Stats section (mt-auto removed, space controlled by mb-10 on the paragraph above) */}
             <div className="flex gap-12">
               <div>
-                <span className="block text-4xl font-bold text-slate-900 mb-1">1+</span>
+                <span className="block text-4xl font-bold text-slate-900 mb-1">2+</span>
                 <span className="text-sm font-medium text-slate-500">Years Experience</span>
               </div>
               <div>
@@ -64,7 +64,7 @@ const About: React.FC = () => {
                   <Server className="w-6 h-6 text-secondary" /> My Expertise
                 </strong>
                 <p className="leading-relaxed text-slate-600 text-sm sm:text-base">
-                  I specialize in building intelligent, autonomous systems using LangGraph, LangChain, and advanced RAG architectures. I bridge the gap between AI research and production by implementing robust MLOps practices and cloud-native deployments on AWS.
+                  I develop LangGraph multi-agent workflows, Model Context Protocol (MCP) integrations, VLM/LLM fine-tuning pipelines (LoRA/QLoRA), and REST APIs. I bridge AI research and production using FastAPI, Docker, GitHub Actions, MLflow, Evidently AI, and AWS (EC2, ECS/Fargate, S3, CloudWatch).
                 </p>
               </div>
             </div>
@@ -77,7 +77,7 @@ const About: React.FC = () => {
                   <Brain className="w-6 h-6 text-accent" /> My Passion
                 </strong>
                 <p className="leading-relaxed text-slate-600 text-sm sm:text-base">
-                  I am passionate about developing AI systems that don't just work in notebooks — but scale in the real world. My goal is to build intelligent agents that can reason, plan, and execute tasks autonomously to solve industrial and logistical challenges.
+                  I am passionate about trustworthy generative AI, grounded retrieval, human-in-the-loop oversight, multimodal vision-language models, and reproducible evaluation — building intelligent systems that work reliably beyond notebooks and into production.
                 </p>
               </div>
             </div>

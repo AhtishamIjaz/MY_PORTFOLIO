@@ -15,41 +15,56 @@ const TFIcon = () => <span className="font-mono font-bold text-orange-500">TF</s
 const TSIcon = () => <span className="font-mono font-bold text-blue-500">TS</span>;
 
 const skills: Skill[] = [
-  // AI & Machine Learning
-  { name: 'Agentic AI Systems', level: 95, category: 'AI & Machine Learning', icon: <Bot className="text-violet-600" /> },
-  { name: 'RAG Architectures', level: 95, category: 'AI & Machine Learning', icon: <Database className="text-cyan-600" /> },
-  { name: 'LLM Fine-Tuning', level: 88, category: 'AI & Machine Learning', icon: <Sparkles className="text-purple-500" /> },
-  { name: 'LangGraph (Advanced)', level: 92, category: 'AI & Machine Learning', icon: <Workflow className="text-blue-600" /> },
-  { name: 'LangChain', level: 94, category: 'AI & Machine Learning', icon: <Link className="text-orange-500" /> },
-  { name: 'CrewAI (Agentic Framework)', level: 90, category: 'AI & Machine Learning', icon: <Users className="text-indigo-500" /> },
-  { name: 'Prompt Engineering', level: 95, category: 'AI & Machine Learning', icon: <MessageSquareText className="text-amber-500" /> },
-  { name: 'Deep Learning (CNN, RNN, LSTM)', level: 90, category: 'AI & Machine Learning', icon: <Brain className="text-pink-500" /> },
+  // AI Agents & Automation
+  { name: 'LangGraph & Multi-Agent Systems', level: 95, category: 'AI Agents & Automation', icon: <Workflow className="text-blue-600" /> },
+  { name: 'LangChain & RAG Systems', level: 95, category: 'AI Agents & Automation', icon: <Link className="text-orange-500" /> },
+  { name: 'MCP & A2A Protocol Integrations', level: 92, category: 'AI Agents & Automation', icon: <Bot className="text-violet-600" /> },
+  { name: 'CrewAI & n8n Automation', level: 90, category: 'AI Agents & Automation', icon: <Users className="text-indigo-500" /> },
+  { name: 'Tool Calling & Prompt Engineering', level: 95, category: 'AI Agents & Automation', icon: <MessageSquareText className="text-amber-500" /> },
 
-  // MLOps & DevOps
-  { name: 'Docker & Containerization', level: 90, category: 'MLOps & DevOps', icon: <Boxes className="text-blue-500" /> },
-  { name: 'CI/CD (GitHub Actions)', level: 88, category: 'MLOps & DevOps', icon: <Settings className="text-slate-600" /> },
-  { name: 'MLflow & Experiment Tracking', level: 85, category: 'MLOps & DevOps', icon: <Activity className="text-pink-600" /> },
-  { name: 'DVC (Data Versioning)', level: 82, category: 'MLOps & DevOps', icon: <HardDrive className="text-indigo-500" /> },
-  { name: 'AWS (EC2, ECR, VPC)', level: 85, category: 'MLOps & DevOps', icon: <Cloud className="text-orange-500" /> },
+  // Machine Learning & DL
+  { name: 'PyTorch & TensorFlow', level: 90, category: 'Machine Learning & DL', icon: <TFIcon /> },
+  { name: 'Hugging Face Transformers', level: 90, category: 'Machine Learning & DL', icon: <Sparkles className="text-purple-500" /> },
+  { name: 'LoRA / QLoRA & Unsloth (PEFT)', level: 88, category: 'Machine Learning & DL', icon: <Cpu className="text-pink-500" /> },
+  { name: 'Scikit-learn, CNNs, RNNs & LSTM', level: 92, category: 'Machine Learning & DL', icon: <Brain className="text-emerald-600" /> },
+  { name: 'YOLO & Computer Vision', level: 86, category: 'Machine Learning & DL', icon: <Monitor className="text-cyan-600" /> },
 
-  // Programming & Development
-  { name: 'Python (Expert)', level: 98, category: 'Programming & Development', icon: <PythonIcon /> },
-  { name: 'C++ & JavaScript', level: 85, category: 'Programming & Development', icon: <Code2 className="text-blue-700" /> },
-  { name: 'FastAPI & Flask', level: 92, category: 'Programming & Development', icon: <Server className="text-emerald-500" /> },
-  { name: 'Streamlit', level: 90, category: 'Programming & Development', icon: <Layout className="text-red-500" /> },
-  { name: 'HTML & CSS (Bootstrap)', level: 88, category: 'Programming & Development', icon: <Layout className="text-orange-600" /> },
+  // Cloud & MLOps
+  { name: 'AWS (EC2, ECS/Fargate, ECR, S3)', level: 88, category: 'Cloud & MLOps', icon: <Cloud className="text-orange-500" /> },
+  { name: 'Docker & Containerization', level: 92, category: 'Cloud & MLOps', icon: <Boxes className="text-blue-500" /> },
+  { name: 'CI/CD (GitHub Actions) & CloudWatch', level: 88, category: 'Cloud & MLOps', icon: <Settings className="text-slate-600" /> },
+  { name: 'MLflow & DVC', level: 86, category: 'Cloud & MLOps', icon: <Activity className="text-pink-600" /> },
+  { name: 'Evidently AI (Drift Monitoring)', level: 85, category: 'Cloud & MLOps', icon: <ShieldCheck className="text-emerald-500" /> },
 
-  // Databases & Tools
-  { name: 'ChromaDB, Weaviate & Redis', level: 92, category: 'Databases & Tools', icon: <Search className="text-indigo-500" /> },
-  { name: 'n8n (Workflow Automation)', level: 88, category: 'Databases & Tools', icon: <Workflow className="text-red-500" /> },
-  { name: 'MySQL & MongoDB', level: 85, category: 'Databases & Tools', icon: <Database className="text-slate-600" /> },
-  { name: 'Power BI', level: 80, category: 'Databases & Tools', icon: <BarChart className="text-blue-600" /> },
-  { name: 'Git & GitHub', level: 92, category: 'Databases & Tools', icon: <Github className="text-slate-800" /> },
+  // APIs, Serving & Apps
+  { name: 'FastAPI, Flask & REST APIs', level: 94, category: 'APIs, Serving & Apps', icon: <Server className="text-emerald-500" /> },
+  { name: 'vLLM & Ollama (Model Serving)', level: 86, category: 'APIs, Serving & Apps', icon: <Cpu className="text-indigo-500" /> },
+  { name: 'Streamlit & AI Interfaces', level: 90, category: 'APIs, Serving & Apps', icon: <Layout className="text-red-500" /> },
+  { name: 'Semantic & Hybrid Search', level: 92, category: 'APIs, Serving & Apps', icon: <Search className="text-cyan-600" /> },
+
+  // Databases & Vector Stores
+  { name: 'PostgreSQL & MySQL', level: 88, category: 'Databases & Vector Stores', icon: <Database className="text-slate-600" /> },
+  { name: 'Pinecone & ChromaDB', level: 92, category: 'Databases & Vector Stores', icon: <Layers className="text-violet-500" /> },
+  { name: 'Weaviate & FAISS', level: 88, category: 'Databases & Vector Stores', icon: <HardDrive className="text-blue-600" /> },
+  { name: 'Redis (State & Caching)', level: 85, category: 'Databases & Vector Stores', icon: <TableProperties className="text-red-500" /> },
+
+  // Programming Languages
+  { name: 'Python (Expert)', level: 98, category: 'Programming Languages', icon: <PythonIcon /> },
+  { name: 'SQL', level: 90, category: 'Programming Languages', icon: <Database className="text-amber-600" /> },
+  { name: 'TypeScript & JavaScript', level: 86, category: 'Programming Languages', icon: <TSIcon /> },
+  { name: 'C++ & Bash Scripting', level: 85, category: 'Programming Languages', icon: <Terminal className="text-slate-700" /> },
 ];
 
 
 const Skills: React.FC = () => {
-    const categories = ['AI & Machine Learning', 'MLOps & DevOps', 'Programming & Development', 'Databases & Tools'] as const;
+    const categories = [
+      'AI Agents & Automation',
+      'Machine Learning & DL',
+      'Cloud & MLOps',
+      'APIs, Serving & Apps',
+      'Databases & Vector Stores',
+      'Programming Languages'
+    ] as const;
 
   return (
     <section id="skills" className="py-16 md:py-24 bg-slate-50/50">
@@ -94,10 +109,12 @@ const Skills: React.FC = () => {
                         viewport={{ once: true }}
                         transition={{ duration: 1, ease: "easeOut" }}
                                                 className={`h-full rounded-full ${
-                          category === 'AI & Machine Learning' ? 'bg-gradient-to-r from-primary to-accent' :
-                          category === 'MLOps & DevOps' ? 'bg-gradient-to-r from-orange-400 to-rose-500' :
-                          category === 'Programming & Development' ? 'bg-gradient-to-r from-sky-400 to-blue-500' :
-                          'bg-gradient-to-r from-blue-500 to-cyan-500'
+                          category === 'AI Agents & Automation' ? 'bg-gradient-to-r from-primary to-accent' :
+                          category === 'Machine Learning & DL' ? 'bg-gradient-to-r from-purple-500 to-pink-500' :
+                          category === 'Cloud & MLOps' ? 'bg-gradient-to-r from-orange-400 to-rose-500' :
+                          category === 'APIs, Serving & Apps' ? 'bg-gradient-to-r from-emerald-400 to-teal-500' :
+                          category === 'Databases & Vector Stores' ? 'bg-gradient-to-r from-indigo-500 to-violet-500' :
+                          'bg-gradient-to-r from-sky-400 to-blue-500'
                         }`}
 
                       />

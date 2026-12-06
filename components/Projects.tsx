@@ -7,89 +7,89 @@ import { motion } from 'framer-motion';
 export const projects: Project[] = [
   {
     id: 1,
-    title: "WeatherPro AI",
-    description: "An industrial-grade MLOps system for real-time weather forecasting using OpenWeatherMap API and RandomForest. Features MLflow tracking and Evidently AI for drift detection.",
-    tags: ["FastAPI", "MLflow", "Evidently AI", "Docker", "AWS"],
-    image: "https://images.unsplash.com/photo-1592210454359-9043f067919b?q=80&w=800&auto=format&fit=crop",
-    githubUrl: "#",
-    demoUrl: "#",
-    slug: "weatherpro-ai"
-  },
-  {
-    id: 2,
-    title: "RAG Career Counseling",
-    description: "An intelligent chatbot built using RAG and LLMs to provide personalized career recommendations based on user profiles and market trends.",
-    tags: ["RAG", "LLM", "Vector DB", "Flask", "Python"],
-    image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=80&w=800&auto=format&fit=crop",
-    githubUrl: "#",
-    demoUrl: "#",
-    slug: "rag-career-counseling"
-  },
-  {
-    id: 3,
-    title: "Agentic Email Assistant",
-    description: "An autonomous agent powered by LangGraph and Docker that manages emails, drafts responses, and categorizes incoming mail with advanced reasoning.",
-    tags: ["LangGraph", "Docker", "Python", "LLM"],
-    image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?q=80&w=800&auto=format&fit=crop",
-    githubUrl: "#",
-    demoUrl: "#",
-    slug: "agentic-email-assistant"
-  },
-  {
-    id: 4,
-    title: "Persistent Interviewer",
-    description: "An AI roleplay interviewer deployed on AWS that maintains session state, providing a realistic and persistent interview experience.",
-    tags: ["AWS", "Python", "LLM", "State Persistence"],
-    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=800&auto=format&fit=crop",
-    githubUrl: "#",
-    demoUrl: "#",
-    slug: "persistent-interviewer"
-  },
-  {
-    id: 5,
-    title: "AI Medical Chatbot",
-    description: "A RAG-based medical assistant capable of answering health-related queries using a curated knowledge base of medical literature.",
-    tags: ["RAG", "Python", "LLM", "Healthcare AI"],
-    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=800&auto=format&fit=crop",
-    githubUrl: "#",
-    demoUrl: "#",
-    slug: "ai-medical-chatbot"
-  },
-  {
-    id: 6,
-    title: "Stock Price Prediction",
-    description: "A deep learning model using LSTM networks to predict future stock prices based on historical time-series data.",
-    tags: ["LSTM", "Python", "TensorFlow", "Finance"],
-    image: "https://images.unsplash.com/photo-1640340434855-6084b1f4901c?q=80&w=800&auto=format&fit=crop",
-    githubUrl: "#",
-    demoUrl: "#",
-    slug: "stock-price-prediction"
-  },
-  {
-    id: 7,
-    title: "LLM Fine-Tuning Pipeline",
-    description: "An end-to-end pipeline for fine-tuning Large Language Models on custom datasets to improve domain-specific performance and instruction following capabilities.",
-    tags: ["LLaMA", "PyTorch", "LoRA", "HuggingFace"],
-    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop",
-    githubUrl: "#",
-    demoUrl: "#",
-    slug: "llm-fine-tuning-pipeline"
-  },
-  {
-    id: 8,
-    title: "SecureOrder-Pro (Digital Employee)",
-    description: "An agentic AI system deployed on Hugging Face acting as a digital employee to automate secure order processing and intelligent customer interactions.",
-    tags: ["Agentic AI", "Hugging Face", "Python", "LLM"],
+    title: "SecureOrder - MCP Server & Agent Ecosystem",
+    description: "Developed a Model Context Protocol (MCP) server exposing order-management, catalog, and customer tools to AI agents with granular access boundaries and A2A coordination.",
+    tags: ["Python", "MCP", "FastAPI", "PostgreSQL", "Docker"],
     image: "https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?q=80&w=800&auto=format&fit=crop",
     githubUrl: "#",
     demoUrl: "#",
     slug: "secureorder-pro"
   },
   {
+    id: 2,
+    title: "Vision-Language Model Fine-Tuning",
+    description: "Fine-tuned Qwen2-VL 2B and Gemma 2B on a single NVIDIA T4 using LoRA/QLoRA and 4-bit quantization (reducing GPU memory usage by ~60%) with image-to-LaTeX extraction.",
+    tags: ["Qwen2-VL", "Gemma 2B", "LoRA/QLoRA", "PyTorch", "Unsloth"],
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop",
+    githubUrl: "#",
+    demoUrl: "#",
+    slug: "llm-fine-tuning-pipeline"
+  },
+  {
+    id: 3,
+    title: "WeatherPro AI - MLOps Pipeline",
+    description: "End-to-end MLOps weather forecasting system with RandomForestRegressor, MLflow experiment tracking, Evidently AI drift monitoring, retraining triggers, and containerized AWS inference.",
+    tags: ["MLflow", "Evidently AI", "FastAPI", "Docker", "AWS"],
+    image: "https://images.unsplash.com/photo-1592210454359-9043f067919b?q=80&w=800&auto=format&fit=crop",
+    githubUrl: "#",
+    demoUrl: "#",
+    slug: "weatherpro-ai"
+  },
+  {
+    id: 4,
+    title: "RAG-Based Career Counseling System",
+    description: "Undergraduate thesis system using semantic indexing, ChromaDB retrieval, query clarification, and grounded LLM generation for personalized academic and career guidance.",
+    tags: ["Python", "LangChain", "ChromaDB", "Flask", "RAG"],
+    image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=80&w=800&auto=format&fit=crop",
+    githubUrl: "#",
+    demoUrl: "#",
+    slug: "rag-career-counseling"
+  },
+  {
+    id: 5,
+    title: "Agentic Email Assistant",
+    description: "Stateful LangGraph workflow for email classification, drafting, evaluation, revision, and human-in-the-loop approval with recovery for interrupted API calls.",
+    tags: ["LangGraph", "Docker", "Python", "Human-in-the-Loop"],
+    image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?q=80&w=800&auto=format&fit=crop",
+    githubUrl: "#",
+    demoUrl: "#",
+    slug: "agentic-email-assistant"
+  },
+  {
+    id: 6,
+    title: "MedGPT (Biomedical RAG Assistant)",
+    description: "Biomedical-document retrieval assistant featuring terminology normalization, source citations, and clinical safety guardrails powered by Sentence-Transformers and ChromaDB.",
+    tags: ["RAG", "LangChain", "ChromaDB", "FastAPI"],
+    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=800&auto=format&fit=crop",
+    githubUrl: "#",
+    demoUrl: "#",
+    slug: "ai-medical-chatbot"
+  },
+  {
+    id: 7,
+    title: "Persistent Roleplay Interviewer",
+    description: "AI roleplay interviewer deployed on AWS that maintains stateful conversation and evaluation context across sessions using LangGraph persistence.",
+    tags: ["AWS", "LangGraph", "Python", "State Persistence"],
+    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=800&auto=format&fit=crop",
+    githubUrl: "#",
+    demoUrl: "#",
+    slug: "persistent-interviewer"
+  },
+  {
+    id: 8,
+    title: "Applied CV, Bot Detection & YOLO MLOps",
+    description: "Built a YOLO detection MLOps pipeline, CNN-based construction progress auditing, and NLP/ensemble social-media bot detection (improving precision by 32%).",
+    tags: ["YOLO", "CNN", "NLP", "DVC", "MLOps"],
+    image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=800&auto=format&fit=crop",
+    githubUrl: "#",
+    demoUrl: "#",
+    slug: "applied-cv-yolo-mlops"
+  },
+  {
     id: 9,
     title: "Kidney Disease Classification Pipeline",
-    description: "An end-to-end MLOps pipeline for classifying kidney disease from medical data. Incorporates MLflow for experiment tracking and DVC for data version control.",
-    tags: ["MLOps", "MLflow", "DVC", "Healthcare", "Python"],
+    description: "End-to-end medical imaging CNN MLOps pipeline incorporating MLflow for experiment tracking and DVC for reproducible dataset and model version control.",
+    tags: ["CNN", "MLflow", "DVC", "Healthcare", "Python"],
     image: "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?q=80&w=800&auto=format&fit=crop",
     githubUrl: "#",
     demoUrl: "#",

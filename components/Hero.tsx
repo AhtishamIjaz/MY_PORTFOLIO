@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { ArrowRight, Download, Github, Linkedin, Mail, Instagram } from "lucide-react";
+import { ArrowRight, Download, FileText, Github, Linkedin, Mail, Instagram } from "lucide-react";
 import { motion } from "framer-motion";
 import { generatePDF } from "../services/pdfGenerator";
 
@@ -78,7 +78,7 @@ const Hero: React.FC = () => {
           >
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
             <span className="text-xs sm:text-sm font-medium text-slate-600">
-              Available for projects
+              AI Automation Engineer @ Evren AI
             </span>
           </motion.div>
 
@@ -90,11 +90,11 @@ const Hero: React.FC = () => {
           >
             I'm{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-accent">
-              Ahtisham
+              Ahtisham Ijaz
             </span>
             <br />
             <span className="relative inline-block mt-2">
-              AI Engineer
+              AI Automation Engineer
               <svg
                 className="absolute w-full h-2 sm:h-3 -bottom-1 left-0 text-primary opacity-50"
                 viewBox="0 0 200 9"
@@ -110,7 +110,7 @@ const Hero: React.FC = () => {
               </svg>
             </span>
             <div className="text-xl md:text-2xl font-medium text-slate-500 mt-2">
-              Agentic AI & RAG Systems | MLOps & Cloud (AWS)
+              Agentic AI & LLM Applications | RAG, MCP & MLOps (AWS)
             </div>
           </motion.h1>
 
@@ -144,9 +144,18 @@ const Hero: React.FC = () => {
               download="Ahtisham_Ijaz_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3 rounded-full border border-slate-200 bg-white text-slate-700 font-medium hover:bg-slate-50 transition-colors flex items-center gap-2 shadow-sm hover:shadow text-sm sm:text-base cursor-pointer"
+              className="px-5 py-3 rounded-full border border-slate-200 bg-white text-slate-700 font-medium hover:bg-slate-50 hover:border-primary/40 transition-colors flex items-center gap-2 shadow-sm hover:shadow text-sm sm:text-base cursor-pointer"
             >
-              <Download className="w-4 h-4" /> Download CV
+              <Download className="w-4 h-4 text-primary" /> Resume
+            </a>
+            <a
+              href={`${import.meta.env.BASE_URL}assets/Ahtisham_Ijaz_Academic_CV.pdf`}
+              download="Ahtisham_Ijaz_Academic_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-3 rounded-full border border-slate-200 bg-white text-slate-700 font-medium hover:bg-slate-50 hover:border-accent/40 transition-colors flex items-center gap-2 shadow-sm hover:shadow text-sm sm:text-base cursor-pointer"
+            >
+              <FileText className="w-4 h-4 text-accent" /> Academic CV
             </a>
           </motion.div>
 
@@ -222,12 +231,12 @@ const Hero: React.FC = () => {
 
 
 const WORDS = [
-  "Agentic AI Systems",
+  "Agentic AI & LangGraph",
+  "MCP & Tool Calling",
   "RAG Architectures",
-  "LangGraph & LangChain",
-  "MLOps & Docker",
-  "AWS Cloud Infrastructure",
-  "Vector Databases"
+  "VLM & LLM Fine-Tuning",
+  "AWS ECS/Fargate & Docker",
+  "MLOps & Drift Monitoring"
 ];
 
 const TypewriterTag: React.FC = () => {
